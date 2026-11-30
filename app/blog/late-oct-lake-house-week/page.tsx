@@ -58,14 +58,7 @@ export default function LateOctLakeHouseWeekPost() {
         <p className="mt-4 text-[14px] text-[var(--text-muted)]">
           Cites: Kentucky Living — SeeSomerset Moonlight Festival 2026
           {" · "}
-          <a
-            href="https://www.kentuckyliving.com/event/lake-cumberland-fall-fest"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline hover:text-[var(--gold-light)]"
-          >
-            Kentucky Living — Lake Cumberland Fall Fest
-          </a>
+          Kentucky Living — Lake Cumberland Fall Fest
           . Organizers double-check before go-live.
         </p>
       </div>
